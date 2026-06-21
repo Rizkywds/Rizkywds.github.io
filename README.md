@@ -1,2 +1,2 @@
 # Rizkywds.github.io
-A personal website
+Hello, world!
